@@ -85,7 +85,7 @@ If you’re unfamiliar with how to do this, read Github’s help documentation h
 
 ## Set up database credentials
 Take the database credentials that you were given by the BOP Community Manager and add them to the ~/.netrc file like so, replacing all of the bolded values with your credentials:
-	echo ‘machine example-machine.mlab.com login example-username password example-password’ >> ~/.netrc 
+	`echo ‘machine example-machine.mlab.com login example-username password example-password’ >> ~/.netrc` 
 
 ## Building and running the project on your computer
 In the terminal, change to the directory you cloned the platform’s source code to, then run the “make” command:
