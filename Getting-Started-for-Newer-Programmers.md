@@ -1,7 +1,6 @@
 If you’d like to submit code to the BOP Digital Platform or make your own version of it, you’ll first need to set up the development environment by installing certain prerequisite tools for developing and running the platform on your personal computer. Then, you'll copy the platform's code to your computer and set up a database connection.
 
-# Setting up the development environment
-## Dependencies and Package Management
+# Setting up the development environment: dependencies and package management
 A project like the BOP Digital Platform generally integrates all or parts of other projects- that’s called a “dependency.”  Those projects in turn might depend on other projects, so you can imagine how many projects and how many files you might need to access!  Luckily, people in the open source development community have bundled many of these projects together into something that’s often referred to as a “package.”  
 
 Using a “package manager,” you can easily download many dependencies from a single place, rather than having to hunt for them.  A package manager also provides easy access to all versions of a dependency, allowing an application to depend on specific versions known to work.
