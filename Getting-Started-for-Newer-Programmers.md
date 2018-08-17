@@ -39,7 +39,7 @@ Pivot is a database abstraction service used to access, query, and aggregate dat
 
 To install Pivot, open your terminal, paste the following command, then hit “enter”:
 	
-```go get github.com/ghetzel/pivot/pivot```
+`go get github.com/ghetzel/pivot/pivot`
 
 ##### Diecast
 Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the platform’s database via the backend, puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  It’s typical for your choice of server-side templating languages to be constrained by your choice of backend language/framework.  The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.
@@ -48,20 +48,19 @@ To install Diecast, open your terminal, paste the following command, then hit �
 	
 `go get github.com/ghetzel/diecast/diecast`
 
-Installing Python package manager (pip)
-The backend of the BOP Digital Platform is written in Python.
- 
-First you’ll need to install a Python package manager called “pip” in order to install the backend’s dependencies.
+#### Installing Python package manager (pip)
+The backend of the BOP Digital Platform is written in Python.  You’ll need to install a Python package manager called “pip” in order to install the backend’s dependencies.
 
 To install pip, run these two commands in the terminal:
-	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-	sudo python get-pip.py
+`	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
+	`sudo python get-pip.py`
 
 Be prepared to enter your computer’s password in the terminal- the password won’t be visible while you’re typing, but if you mess up you can hit “ctrl + c” to do it over again.
 
+***
 
 
-For Windows
+### For Windows
 
 Windows: Installing Chocolatey
 
@@ -71,28 +70,28 @@ Windows: Installing Windows Subsystem for Linux (WSL)
 WSL: https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
 
+***
 
+# Getting the BOP Digital Platform’s code and running it locally (on your personal computer)
 
-Getting the BOP Digital Platform’s code and running it locally (on your personal computer)
-
-Forking and cloning the repository
+## Forking and cloning the repository
 In Github, copying a repository is called “forking.”  Making a repository available for editing on your personal computer is called “cloning.” 
 
 To get the platform working on your computer, you’ll need to fork it and then clone it by visiting the project’s page here: https://github.com/BillionOysterProject/digital-platform-beta
 
 If you’re unfamiliar with how to do this, read Github’s help documentation here: https://help.github.com/articles/fork-a-repo/
 
-Set up database credentials
+## Set up database credentials
 Take the database credentials that you were given by the BOP Community Manager and add them to the ~/.netrc file like so, replacing all of the bolded values with your credentials:
 	echo ‘machine example-machine.mlab.com login example-username password example-password’ >> ~/.netrc 
 
-Building and running the project on your computer
+## Building and running the project on your computer
 In the terminal, change to the directory you cloned the platform’s source code to, then run the “make” command:
-	cd digital-platform-beta
-	make
-	make run-development
+`	cd digital-platform-beta`
+	`make`
+	`make run-development`
 
-Logging in to the BOP Digital Platform locally
+## Logging in to the BOP Digital Platform locally
 In order to see your work while you’re developing, in your browser, go to: http://localhost:28419
 
 Sign in with your platform credentials and you’re ready to go!
