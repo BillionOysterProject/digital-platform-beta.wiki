@@ -23,34 +23,34 @@ You will also need to acquire credentials for the development database from the 
 
 ## For macOS
 
-#### macOS: Installing Homebrew
+### Installing Homebrew
 By default, macOS does not come with a standard package manager for installing development tools (the Apple App Store is not the same as a package manager).  “Homebrew” is a popular package manager used when developing software on Macs.  To install it, go to the following URL and follow the instructions there: https://brew.sh/
 
-#### Installing Golang
+### Installing Golang
 Golang (also called “Go”: https://golang.org/) is a statically-typed compiled language originally developed by Google that emphasizes speed, efficiency, and simple, easy-to-understand code.  Golang is used in this project in the database abstraction and frontend templating modules (see next section).  
 
 To install Golang, open your computer’s terminal (you can find this by going to Finder > Applications > Utilities > Terminal).  Paste the following command, then hit “enter”: 
 	
 `brew install go`
 
-#### Installing Golang dependencies: Pivot and Diecast
+### Installing Golang dependencies: Pivot and Diecast
 The platform uses two Golang projects, Pivot and Diecast, to “decouple” parts of the system from each other.  This means that instead of being interconnected, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
 
-##### Pivot
+#### Pivot
 Pivot is a database abstraction service used to access, query, and aggregate data across a variety of database systems, written in Golang.  In this project, Pivot is used to interact with the MongoDB database (https://www.mongodb.com/) we’re currently using.  The benefit of using Pivot is that it allows you to write the backend code once, regardless of which (supported) database you use.  (Usually, you write backend code that is specific to one/a handful of databases.)  Pivot allows us to change or add databases in the future without rewriting the backend code.
 
 To install Pivot, open your terminal, paste the following command, then hit “enter”:
 	
 `go get github.com/ghetzel/pivot/pivot`
 
-##### Diecast
+#### Diecast
 Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the platform’s database via the backend, puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  It’s typical for your choice of server-side templating languages to be constrained by your choice of backend language/framework.  The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.
 
 To install Diecast, open your terminal, paste the following command, then hit “enter”:
 	
 `go get github.com/ghetzel/diecast/diecast`
 
-#### Installing Python package manager (pip)
+### Installing Python package manager (pip)
 The backend of the BOP Digital Platform is written in Python.  You’ll need to install a Python package manager called “pip” in order to install the backend’s dependencies.
 
 To install pip, run these two commands in the terminal:
@@ -62,7 +62,7 @@ Be prepared to enter your computer’s password in the terminal- the password wo
 ***
 
 
-### For Windows
+## For Windows
 
 Windows: Installing Chocolatey
 
