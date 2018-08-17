@@ -18,7 +18,10 @@ You’ll ultimately download the following dependencies- make sure you download 
 
 You will also need to acquire credentials for the development database from the BOP Community Manager: <bop.digital.platform@nyharbor.org>.  
 
-### For macOS
+***
+
+
+## For macOS
 
 #### macOS: Installing Homebrew
 By default, macOS does not come with a standard package manager for installing development tools (the Apple App Store is not the same as a package manager).  “Homebrew” is a popular package manager used when developing software on Macs.  To install it, go to the following URL and follow the instructions there: https://brew.sh/
