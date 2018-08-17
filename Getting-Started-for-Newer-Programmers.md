@@ -14,10 +14,10 @@ You’ll ultimately download the following dependencies- make sure you download 
 * Golang
 * Pivot
 * Diecast
-* Python tools
+* Python package manager
 * Backend dependencies
 
-You will also need to acquire credentials for the development database from the BOP Community Manager <bop.digital.platform@nyharbor.org>.  
+You will also need to acquire credentials for the development database from the BOP Community Manager: <bop.digital.platform@nyharbor.org>.  
 
 ### For macOS
 
@@ -39,7 +39,7 @@ Pivot is a database abstraction service used to access, query, and aggregate dat
 
 To install Pivot, open your terminal, paste the following command, then hit “enter”:
 	
-`go get github.com/ghetzel/pivot/pivot`
+```go get github.com/ghetzel/pivot/pivot```
 
 ##### Diecast
 Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the platform’s database via the backend, puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  It’s typical for your choice of server-side templating languages to be constrained by your choice of backend language/framework.  The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.
