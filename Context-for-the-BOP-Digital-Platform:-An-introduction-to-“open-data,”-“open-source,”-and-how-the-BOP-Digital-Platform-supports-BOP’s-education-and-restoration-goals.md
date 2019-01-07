@@ -1,21 +1,23 @@
-The BOP Digital Platform is an open source software development project that facilitates the sharing of open data with educators, students, community scientists, and professional scientists in support of BOP’s education and restoration goals.  I’ve excerpted and adapted pieces from a 2017 blog post I wrote, “A Beginner’s Guide to Open Data and Open Source for Environmental Justice” in this section to provide a basic understanding of these concepts. 
+The BOP Digital Platform is an open source software development project that facilitates the sharing of open data with educators, students, community scientists, and professional scientists in support of BOP’s education and restoration goals.  I’ve excerpted and adapted pieces from a 2017 blog post I wrote, [“A Beginner’s Guide to Open Data and Open Source for Environmental Justice”](https://billionoysterproject.org/a-beginners-guide-to-open-data-and-open-source-for-environmental-justice/) in this section to provide a basic understanding of these concepts. 
 
 # What is “open data?”
-Open data is “publicly available data structured for usability and computability that can be universally and readily accessed, used, and redistributed free of charge.”  You’ll most often hear this term in discussions about government data.  Non-partisan non-profits like the Sunlight Foundation advocate for governments around the world, at all levels, to release the data they collect in order to make them more transparent and accountable to their citizens.
+Open data is [“publicly available data structured for usability and computability that can be universally and readily accessed, used, and redistributed free of charge.”](http://thegovlab.org/improving-non-profits-with-open-data/)  You’ll most often hear this term in discussions about government data.  Non-partisan non-profits like the Sunlight Foundation advocate for governments around the world, at all levels, to release the data they collect in order to make them more transparent and accountable to their citizens.
 
 New York City passed its first open data law in 2012, and since then, the city has worked to make more information available online, from street tree locations to water quality measurements and beyond.  According to the Mayor’s Office of Data Analytics, NYC’s open data law “mandates full coverage of all City public data by 2018.” (For a good overview on NYC Open Data, read this post from the Gotham Gazette, and check out the city’s official NYC Open Data website.)
 
 Open data isn’t just about the government.  Many businesses, universities, and non-profits rely on open data for their work, and in turn, they can open their data to support others.  However, “available” isn’t the same as “easy to use.”  Open data advocates say that accessing data must be a user-friendly process for both technical users like software developers and non-technical users alike.
-What is “open source” technology, and how is it related to open data?
+
+# What is “open source” technology, and how is it related to open data?
 It’s useful to think of data as bits of information.  In contrast, “open source” has to do with the technology that uses the data- like computer applications.  Applications are essentially a collection of tasks a user directs the computer to do.  The water temperature at every BOP Oyster Research Station is data.  An application would give a computer a task like “display water temperature data on a user’s screen when a user clicks ‘submit’.”
 
 These tasks are written in programming languages (like C, Go, JavaScript, or Python).  The full set of tasks, written in a programming language, is called the “source code” of an application.  “Open source” means that the computer programmer has made the source code open to the public and free to use and build on.
 
 Just like with open data, “open” doesn’t necessarily mean “accessible.”  There can be several barriers to entry, including:
-Programming language choice.  Is the source code written in a common computer language that many people know, or a more obscure one?
+
+- Programming language choice.  Is the source code written in a common computer language that many people know, or a more obscure one?
 
 
-Comments.  The source code for an application is written in a computer language, but most languages allow you to include comments, meant to be read by people instead of computers, in English or the programmer’s native language.  These comments can help someone looking at the source code better understand how the application works.  Source code without comments can make it more difficult for another programmer to use the code.
+- Comments.  The source code for an application is written in a computer language, but most languages allow you to include comments, meant to be read by people instead of computers, in English or the programmer’s native language.  These comments can help someone looking at the source code better understand how the application works.  Source code without comments can make it more difficult for another programmer to use the code.
 
 
 Documentation.  In addition to comments in the code, most applications should have documentation about how to use the program, how to get started, and how to contribute to the project.  If they don’t, it makes it more difficult for new users to contribute.  For example, the documentation for Google’s open source programming language “Go” includes a page that explains their specific process for how someone should contribute new code and when a contributor can expect it to be reviewed.
