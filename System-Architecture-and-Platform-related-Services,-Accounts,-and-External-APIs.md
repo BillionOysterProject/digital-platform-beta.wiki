@@ -3,7 +3,7 @@ View a larger version of this diagram [here](https://github.com/BillionOysterPro
  
 ![smaller version of the architecture diagram](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/digital-platform-beta-architecture-diagram%20small.png)
 
-# List of Services
+##  List of Services
 ### MongoDB (formerly accessed via mLab, a database-as-a-service which was acquired by MongoDB in October 2018)
 
 ### Cloudflare
@@ -43,3 +43,23 @@ The platform relies on the following datasets from NYC Open Data:
 * [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)
 
 * [2017-2018 School Locations](https://data.cityofnewyork.us/Education/2017-2018-School-Locations/p6h4-mpyy)
+
+## Architecture Notes
+
+The platform uses two Golang projects, Pivot and Diecast, to "decouple" parts of the system from each other.  This means that instead of being interconnected, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
+
+### Pivot
+
+Pivot is a database abstraction service used to access, query, and aggregate data across a variety of database systems, written in Golang.  It has been used/is currently in use in production-level systems at several for-profit companies dealing in at least two million database operations/day (the platform sees a couple hundred/day).  You can learn more about Pivot or contact its developer through Github: [https://github.com/ghetzel/pivot](https://github.com/ghetzel/pivot)  
+
+In this project, Pivot is used to interact with the MongoDB database (https://www.mongodb.com/) we’re currently using.  The benefit of using Pivot is that it allows you to write the backend code *once*, regardless of which (supported) database you use.  (Usually, you write backend code that is specific to one/a handful of databases.)  Pivot allows us to change or add databases in the future without rewriting the backend code.
+
+### Diecast
+
+Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the platform’s database via the backend, puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  
+
+Usually, the backend language/framework of an application dictates which templating languages you'll use.  For example, many Python applications use the [Django templating language](https://docs.djangoproject.com/en/2.1/ref/templates/language/), and many Ruby applications use [Liquid](https://help.shopify.com/en/themes/liquid).
+
+The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.  While Diecast itself is built in Golang, and is essentially an extension of Go's templating language, you do not need to use Go as the backend language of your application to use Diecast- in our case, the BOP Digital Platform uses Python on the backend.   
+
+You can learn more about Diecast or contact its developer through Github: [https://github.com/ghetzel/diecast](https://github.com/ghetzel/diecast)
