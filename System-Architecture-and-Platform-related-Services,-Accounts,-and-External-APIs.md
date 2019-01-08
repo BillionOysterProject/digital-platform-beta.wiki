@@ -48,6 +48,8 @@ The platform relies on the following datasets from NYC Open Data:
 
 The platform uses two Golang projects, Pivot and Diecast, to "decouple" parts of the system from each other.  This means that instead of being interconnected, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
 
+One of our goals with the redesign of the platform was to make it easier to change or upgrade pieces of the platform (like which database we use, or what backend language we use) without having to do a full rewrite.  We also wanted to make it easier for future contributors from various backgrounds to be able to work on the platform.
+
 ### Pivot
 
 Pivot is a database abstraction service used to access, query, and aggregate data across a variety of database systems, written in Golang.  It has been used/is currently in use in production-level systems at several for-profit companies dealing in at least two million database operations/day (the platform sees a couple hundred/day).  You can learn more about Pivot or contact its developer through Github: [https://github.com/ghetzel/pivot](https://github.com/ghetzel/pivot)  
