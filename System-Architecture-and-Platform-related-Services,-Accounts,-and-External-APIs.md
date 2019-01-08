@@ -48,7 +48,7 @@ The platform relies on the following datasets from NYC Open Data's API:
 
 The platform uses two Golang projects, Pivot and Diecast, to "decouple" parts of the system from each other.  This means that instead of being interconnected, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
 
-One of our goals with the redesign of the platform was to make it easier to change or upgrade pieces of the platform (like which database we use, or what backend language we use) without having to do a full rewrite.  We also wanted to make it easier for future contributors from various backgrounds to be able to work on the platform.
+One of our goals with the redesign of the platform was to make it easier to change or upgrade pieces of the platform (like which database we use, or what backend language we use) without having to do a full rewrite.  The original platform was built based off MEAN.JS, and we found that it meant we were stuck with   We also wanted to make it easier for future contributors from various backgrounds to be able to work on the platform.
 
 ### Pivot
 
