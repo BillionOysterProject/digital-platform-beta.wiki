@@ -46,9 +46,15 @@ The platform relies on the following datasets from NYC Open Data's API:
 
 ## Architecture Notes
 
-The platform uses two Golang projects, Pivot and Diecast, to "decouple" parts of the system from each other.  This means that instead of being interconnected, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
+The platform uses two Golang projects, Pivot and Diecast, to "decouple" parts of the system from each other.  This means that instead of being heavily dependent, the two components can exist separately.  Decoupling is a popular concept in system architecture because it allows you to swap out components of a system without rewriting all of the individual parts. 
 
-One of our goals with the redesign of the platform was to make it easier to change or upgrade pieces of the platform (like which database we use, or what backend language we use) without having to do a full rewrite.  The original platform was built based off MEAN.JS, and we found that it meant we were stuck with   We also wanted to make it easier for future contributors from various backgrounds to be able to work on the platform.
+One of our goals with the redesign of the platform was to make it easier to change or upgrade pieces of the platform (like which database we use, or what backend language we use) without having to do a full rewrite.  The original platform was built based off [MEAN.JS](https://github.com/meanjs), and we found that it meant we were stuck with an old version of AngularJS (Angular 1) that discouraged possible pro-bono developers from contributing.  *(Angular 1 is a depreciated version that is significantly different from later versions, so developers would have to have been using it and working in the industry circa 2011-2015 when this version was popular.  A complete rewrite of Angular (version 2) was released in 2016 and is completely different than v1, which is [a source of controversy](https://medium.com/the-startup-lab-blog/the-history-of-angular-3e36f7e828c7).)*  
+
+
+
+It also made it difficult for the platform to function as a welcoming project for students and new programmers to contribute to 
+
+We also wanted to make it easier for future contributors from various backgrounds to be able to work on the platform.
 
 ### Pivot
 
