@@ -1,0 +1,1 @@
+![architecture diagram for the digital platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/digital-platform-beta-architecture-diagram.png)
