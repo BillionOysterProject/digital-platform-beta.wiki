@@ -58,9 +58,9 @@ In this project, Pivot is used to interact with the MongoDB database (https://ww
 
 ### Diecast
 
-Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the platform’s database via the backend, puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  
+Diecast is a standalone web server that consumes REST services, passes the response into templates, and serves the results.  This means that Diecast takes data from the [platform’s API](https://github.com/BillionOysterProject/digital-platform-beta/wiki/API), puts it into the correct spots in a template, and creates the HTML, CSS, and/or JavaScript files that run in your browser.  
 
-Usually, the backend language/framework of an application dictates which templating languages you'll use.  For example, many Python applications use the [Django templating language](https://docs.djangoproject.com/en/2.1/ref/templates/language/), and many Ruby applications use [Liquid](https://help.shopify.com/en/themes/liquid).
+Usually, the backend language/framework of an application dictates which templating languages you'll use.  For example, many Python applications use the [Django templating language](https://docs.djangoproject.com/en/2.1/ref/templates/language/), and many Ruby applications use [Liquid](https://help.shopify.com/en/themes/liquid) or [ERB](https://en.wikipedia.org/wiki/ERuby).
 
 The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.  While Diecast itself is built in Golang, and is essentially an extension of Go's templating language, you do not need to use Go as the backend language of your application to use Diecast- in our case, the BOP Digital Platform uses Python on the backend.   
 
