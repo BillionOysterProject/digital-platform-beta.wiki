@@ -120,33 +120,35 @@ You can type the full name into the browser including the commas and spaces.  Yo
 
 And will then display this JSON:
 
-**[**
+```
+[
 
-**{**
+    {
 
-"_id": "5aa8337061d6e00b838b30a3",
+        "_id": "5aa8337061d6e00b838b30a3",
 
-"bodyOfWater": "Upper Harbor",
+        "bodyOfWater": "Upper Harbor",
 
-"boroughCounty": "Brooklyn",
+        "boroughCounty": "Brooklyn",
 
-"latitude": **40.654318**,
+        "latitude": 40.654318,
 
-"longitude": **-74.019763**,
+        "longitude": -74.019763,
 
-"name": "Outer Lagoon, Bush Terminal Park",
+        "name": "Outer Lagoon, Bush Terminal Park",
 
-"nycParkId": "BT15",
+        "nycParkId": "BT15",
 
-"nycParkName": "Bush Terminal Park",
+        "nycParkName": "Bush Terminal Park",
 
-"propertyOwner": "NYC Department of Parks and Recreation",
+        "propertyOwner": "NYC Department of Parks and Recreation",
 
-"state": "NY"
+        "state": "NY"
 
-**}**
+    }
 
-**]**
+]
+```
 
 Looking at this same example, you can see that the URL is broken up into several parts separated by "/":
 
