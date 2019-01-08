@@ -162,11 +162,9 @@ Looking at this same example, you can see that the URL is broken up into several
 
 * ...and second, the value: **/Outer Lagoon, Bush Terminal Park**
 
-[https://platform-beta.bop.nyc/api/sites/?q=name/Outer Lagoon, Bush Terminal Park](https://platform-beta.bop.nyc/api/sites/?q=name/Outer Lagoon, Bush Terminal Park)
-
 Here’s the basic syntax (note that the words [in brackets] are placeholders for what you’d type in- you don’t actually type in the brackets themselves):
 
-**https://platform-beta.bop.nyc/api/**[table in the database]**/?**[parameter type]**=**[field]**/**[operator type]:[value]
+**https://platform-beta.bop.nyc/api/[table in the database]/?[parameter type]=[field]/[operator type]:[value]**
 
  These criteria are expressed as "field/value" pairs, optionally specifying a _comparison operator_ the values should be checked with.
 
