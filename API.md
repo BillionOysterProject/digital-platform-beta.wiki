@@ -48,7 +48,7 @@ With the Digital Platform's API, a unique URL (and there can be thousands or eve
 
 The routes page <[https://platform-beta.bop.nyc/api/routes](https://platform-beta.bop.nyc/api/routes)> lists all of the paths to the endpoints that can be accessed via the API, a description of each endpoint, the methods for accessing them, and the parameters each endpoint accepts.  (We’ll explain parameters in the next section.)
 
-The documentation page <[https://platform-beta.bop.nyc/documentation](https://platform-beta.bop.nyc/documentation)> lists the API endpoints
+The documentation page <[https://platform-beta.bop.nyc/documentation](https://platform-beta.bop.nyc/documentation)> also lists the API endpoints.
 
 ### Filtering Collections 
 
