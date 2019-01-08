@@ -3,57 +3,42 @@
 Everything in the BOP Digital Platform’s database can be accessed and manipulated via the platform’s REST API, which is a method of allowing different programs to "talk" to each other.  Through the API, we make platform data accessible in several different formats.  The format most useful to non-technical users is probably as a .tsv (“tab separated values”) file that can be imported into a spreadsheet application like [Google Sheets](https://support.google.com/docs/answer/40608?co=GENIE.Platform%3DDesktop&hl=en) or Excel.  By following the directions later in this section, you can write a simple query in the URL bar of your browser that will allow you to target, sort, and download the data you’re looking for based on criteria you specify (like “contains,” “less than,” “greater than,” etc.).   
 
 For more technical users, we transform data from how it is stored in the database into a format called [JSON](https://dev.socrata.com/docs/formats/json.html) (JavaScript Object Notation).  This makes the platform’s data accessible in a standard, widely used/understood format that most developers are familiar with.  JSON is also fairly readable to non-developers- here’s an example of how JSON is used to represent one entry from the Sites table in the platform’s database, the site Bush Terminal Park:
+<br/>
+```
+[
 
-`[
-     {
-          "_id": "5aa8337061d6e00b838b30a3",
-          "bodyOfWater": "Upper Harbor",
-          "boroughCounty": "Brooklyn",
-          "latitude": 40.654318,
-"longitude": -74.019763,
-"name": "Outer Lagoon, Bush Terminal Park",
-"nycParkId": "BT15",
-"nycParkName": "Bush Terminal Park",
-"propertyOwner": "NYC Department of Parks and Recreation",
-"state": "NY"
-}
+    {
+
+        "_id": "5aa8337061d6e00b838b30a3",
+
+        "bodyOfWater": "Upper Harbor",
+
+        "boroughCounty": "Brooklyn",
+
+        "latitude": 40.654318,
+
+        "longitude": -74.019763,
+
+        "name": "Outer Lagoon, Bush Terminal Park",
+
+        "nycParkId": "BT15",
+
+        "nycParkName": "Bush Terminal Park",
+
+        "propertyOwner": "NYC Department of Parks and Recreation",
+
+        "state": "NY"
+
+    }
+
 ]
-`
-
-
-**[**
-
-**{**
-
-"_id": "5aa8337061d6e00b838b30a3",
-
-"bodyOfWater": "Upper Harbor",
-
-"boroughCounty": "Brooklyn",
-
-"latitude": **40.654318**,
-
-"longitude": **-74.019763**,
-
-"name": "Outer Lagoon, Bush Terminal Park",
-
-"nycParkId": "BT15",
-
-"nycParkName": "Bush Terminal Park",
-
-"propertyOwner": "NYC Department of Parks and Recreation",
-
-"state": "NY"
-
-**}**
-
-**]**
+```
 
 Additionally, we make geospatial data accessible using a specific type of JSON called [GeoJSON](https://dev.socrata.com/docs/formats/geojson.html), which contains the information necessary to plot platform data on a map as points, lines ("line strings"), and shapes (“polygons”).  Using GeoJSON, we can import platform data into popular mapping applications like [ArcGIS](https://doc.arcgis.com/en/arcgis-online/reference/geojson.htm), [Google Maps](https://developers.google.com/maps/documentation/javascript/datalayer), and [mapbox](https://www.mapbox.com/help/define-geojson/).  
 
 *(Without an API, in order to access data from the database, a developer would need to write queries using either the specific language for that database [or a client library for that database written in a backend language]- and there are dozens of different databases and languages for accessing them.  By providing an API, we make it much easier to access this data.)*
 
-We also use the platform’s API in the frontend of the platform itself.  This allows the frontend developer to access and manipulate data from the database independently of how the code is written on the backend- another example of "decoupling."
+We also use the platform’s API in the frontend of the platform itself.  This allows the frontend developer to access and manipulate data from the database independently of how the code is written on the backend- an example of "decoupling."
 
 With an API, a unique URL (and there can be thousands or even millions of these URLs for just one website) is created to represent each object OR collection of objects.  (You can think of an object as one item/record/entry in a database, and a collection of objects as a whole table in a database.)  These unique urls are called "endpoints."  One example of an endpoint for the BOP Digital Platform would be the database ID for one site in the “Sites” table in the database: <[https://platform-beta.bop.nyc/api/sites/5aa8337061d6e00b838b30a3](https://platform-beta.bop.nyc/api/sites/5aa8337061d6e00b838b30a3)>.  Another example would be the collection of sites (essentially, the entire “Sites” table in the database): <[https://platform-beta.bop.nyc/api/sites](https://platform-beta.bop.nyc/api/sites)>.  This endpoint allows you to access the full list of sites in the database, along with all of the properties, or fields, for each site, such as latitude and longitude, body of water, NYC Parks name, borough, state, and more.
 
