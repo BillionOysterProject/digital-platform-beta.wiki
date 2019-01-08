@@ -38,7 +38,7 @@ View a larger version of this diagram [here](https://github.com/BillionOysterPro
 
 ### NYC Open Data
 
-The platform relies on the following datasets from NYC Open Data:
+The platform relies on the following datasets from NYC Open Data's API:
 
 * [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)
 
