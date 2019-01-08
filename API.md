@@ -4,6 +4,23 @@ Everything in the BOP Digital Platform’s database can be accessed and manipula
 
 For more technical users, we transform data from how it is stored in the database into a format called [JSON](https://dev.socrata.com/docs/formats/json.html) (JavaScript Object Notation).  This makes the platform’s data accessible in a standard, widely used/understood format that most developers are familiar with.  JSON is also fairly readable to non-developers- here’s an example of how JSON is used to represent one entry from the Sites table in the platform’s database, the site Bush Terminal Park:
 
+`[
+     {
+          "_id": "5aa8337061d6e00b838b30a3",
+          "bodyOfWater": "Upper Harbor",
+          "boroughCounty": "Brooklyn",
+          "latitude": 40.654318,
+"longitude": -74.019763,
+"name": "Outer Lagoon, Bush Terminal Park",
+"nycParkId": "BT15",
+"nycParkName": "Bush Terminal Park",
+"propertyOwner": "NYC Department of Parks and Recreation",
+"state": "NY"
+}
+]
+`
+
+
 **[**
 
 **{**
