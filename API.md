@@ -152,7 +152,7 @@ And will then display this JSON:
 
 Looking at this same example, you can see that the URL is broken up into several parts separated by "/":
 
-* The first part is the regular URL for the platform: **[https://platform-beta.bop.ny**c](https://platform-beta.bop.nyc)
+* The first part is the regular URL for the platform: **[https://platform-beta.bop.nyc**](https://platform-beta.bop.nyc)
 
 * The second part is how you access the API: **/api**
 
