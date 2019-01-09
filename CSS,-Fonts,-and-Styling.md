@@ -1,3 +1,7 @@
+### BOP brand font and style guidelines
+
+For BOP staff, you can find BOP’s Graphic Style Guide in our internal Google Drive.  Use this guide to find the appropriate fonts, colors, and images.  There is some flexibility when it comes to the platform but we tend to use the font Roboto or Roboto Condensed both on the platform and in presentation materials.  It makes it more cohesive with the rest of BOP’s communications.
+
 ### Bootstrap
 
 [Bootstrap](https://getbootstrap.com/) is a very popular open source frontend library.  Most of the CSS for the platform comes from Bootstrap.  Consult their [documentation](https://getbootstrap.com/docs/4.1/getting-started/introduction/) when you want to add new elements to the platform.  
