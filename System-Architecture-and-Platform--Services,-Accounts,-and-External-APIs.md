@@ -63,9 +63,9 @@ You can learn more about Diecast or contact its developer through Github: [https
 
 ### NYC Open Data
 
-NYC Open Data is the city's repository for official city government data.  You can read more about open data in general, and NYC Open Data in particular, in our wiki page, "[Introduction to 'open data,' 'open source,' and how Billion Oyster Project uses these tools for restoration and education](https://github.com/BillionOysterProject/digital-platform-beta/wiki/Introduction-to-%E2%80%9Copen-data,%E2%80%9D-%E2%80%9Copen-source,%E2%80%9D-and-how-Billion-Oyster-Project-uses-these-tools-for-restoration-and-education)."
+NYC Open Data is the city's repository for official city government data.  You can read more about open data in general in our wiki page, "[Introduction to 'open data,' 'open source,' and how Billion Oyster Project uses these tools for restoration and education](https://github.com/BillionOysterProject/digital-platform-beta/wiki/Introduction-to-%E2%80%9Copen-data,%E2%80%9D-%E2%80%9Copen-source,%E2%80%9D-and-how-Billion-Oyster-Project-uses-these-tools-for-restoration-and-education)."  You can read about our specific use of NYC Open Data on this page of our wiki: [Accessing NYC Open Data's API to Import Relevant City Datasets](https://github.com/BillionOysterProject/digital-platform-beta/wiki/Accessing-NYC-Open-Data%E2%80%99s-API-to-Import-Relevant-City-Datasets)
 
-NYC Open Data uses Socrata to manage their APIs- to learn how to work with their API you can view the "API Docs" option that accompanies each dataset (click "API" in the top right).  [Here's an example](https://dev.socrata.com/foundry/data.cityofnewyork.us/98et-3mve) from a dataset we use.  The platform relies on the following datasets from NYC Open Data's API:
+The platform relies on the following datasets from NYC Open Data's API:
 
 * [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)
 
