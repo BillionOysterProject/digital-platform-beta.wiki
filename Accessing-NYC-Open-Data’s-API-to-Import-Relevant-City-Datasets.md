@@ -1,11 +1,17 @@
 New York City agencies are legally required to make certain datasets public and to update them regularly, which the City does through the website [NYC Open Data](https://opendata.cityofnewyork.us/).  Using NYC Open Data’s API, we can pull in the latest information about public schools, parks, land use, and more.  The platform is currently using the following open datasets:
 
 * [2017-2018 School Locations](https://data.cityofnewyork.us/Education/2017-2018-School-Locations/p6h4-mpyy)
-<br/> We use this dataset for the sign up process.  Initially, each teacher participant created their school's "organization" when they signed up for the platform, but this lead to a number of duplicates when some teachers listed their school by name and others listed it by number.  By pulling school information from the Department of Education (DOE), we:
+<br/> We use this dataset for the sign up process.  (It's in use on the current platform and will be incorporated into the new sign up form as well.)  Initially, each teacher participant created their school's "organization" when they signed up for the platform, but this lead to a number of duplicates when some teachers listed their school by name and others listed it by number.  By pulling school information from the Department of Education (DOE), we:
   * Avoid duplicates 
   * Shorten the sign up form
   * Ensure a higher level of accuracy
   * Gain extra information about a school, like their City Council district or principal's phone number
   * Create an auto-updating system- the city is required to update this dataset at least yearly, so by pulling the data from the API any changes to the school's info get updated automatically  
 
-* [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)- Student demographic and enrollment data by school from 2013-14 through 2017-18
+* [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)
+<br/> This dataset contains student demographic and enrollment data by school from 2013-14 through 2017-18.  Recently, the NYC DOE has started moving away from the commonly used "Title I" designation as its core metric for identifying high-needs schools.  Instead, they use Poverty % and the Economic Need Index.  Since each school has a unique identifying code in the City's database (sometimes referred to as the "ATS Code," sometimes the "DBN" in different datasets), and we associated that code with each school's "organization" in our database, we were able to pull in this set of demographic data, which includes the economic data above, plus numbers and percentages of students by race, ethnicity, disability, and more.  It's a way that we can make sure our team devotes extra resources and attention to schools who need us the most.
+
+Going forward, we're also planning to include other NYC Open Data sets.  We included the unique identifying code used by the NYC Parks Department for each city park for each of our restoration sites in the database, which means we can provide information for participants on the site's accessibility for people with disabilities, bathrooms, waterfront access points, and more.  This will provide teachers with a crucial piece of support to help them plan for and differentiate their instruction for their students.  Environmental datasets from agencies like the Department of Environmental protection will allow students to compare their data to the city's. And information about political districts can support students who want to engage with local politicians about what they want to see in their communities.  
+
+If you're interested in seeing a particular NYC Open Data set on the platform, you can get in touch with Heather Flanagan, the platform's developer and product manager, at: bop.digital.platform@nyharbor.org
+
