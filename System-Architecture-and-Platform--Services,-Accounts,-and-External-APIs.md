@@ -24,7 +24,7 @@ Diecast is a standalone web server that consumes REST services, passes the respo
 
 Usually, the backend language/framework of an application dictates which templating languages you'll use.  For example, many Python applications use the [Django templating language](https://docs.djangoproject.com/en/2.1/ref/templates/language/), and many Ruby applications use [Liquid](https://help.shopify.com/en/themes/liquid) or [ERB](https://en.wikipedia.org/wiki/ERuby).
 
-The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.  While Diecast itself is built in Golang, and is essentially an extension of Go's templating language, you do not need to use Go as the backend language of your application to use Diecast- in our case, the BOP Digital Platform uses Python on the backend.   
+The benefit of using Diecast is that it allows you to build the frontend of a web application completely independently of the backend, without being locked into any particular backend language or framework.  While Diecast itself is built in Golang, and is essentially an extension of [Go's templating language](https://golang.org/pkg/text/template/), you do not need to use Go as the backend language of your application to use Diecast- in our case, the BOP Digital Platform uses Python on the backend.   
 
 You can learn more about Diecast or contact its developer through Github: [https://github.com/ghetzel/diecast](https://github.com/ghetzel/diecast)
 
