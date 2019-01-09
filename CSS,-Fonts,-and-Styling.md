@@ -12,6 +12,7 @@ The BOP Digital Platform uses icons from [Font Awesome 4.7](https://fontawesome.
 
 For weather icons, we’re using an open source project that is appropriately titled, "[Weather Icons](https://erikflowers.github.io/weather-icons/)."  To add a weather icon to the html, follow this format: 
 
+` <i class="wi wi-night-sleet"></i>`
 
 To add other icon font libraries, follow this general process:
 
