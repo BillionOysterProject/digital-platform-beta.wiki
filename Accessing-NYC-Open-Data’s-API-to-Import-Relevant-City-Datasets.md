@@ -1,4 +1,8 @@
-New York City agencies are legally required to make certain datasets public and to update them regularly, which the City does through the website [NYC Open Data](https://opendata.cityofnewyork.us/).  Using NYC Open Data’s API, we can pull in the latest information about public schools, parks, land use, and more.  The platform is currently using the following open datasets:
+New York City agencies are legally required to make certain datasets public and to update them regularly, which the City does through the website [NYC Open Data](https://opendata.cityofnewyork.us/).  Using NYC Open Data’s API, we can pull in the latest information about public schools, parks, land use, and more.  
+
+NYC Open Data uses Socrata to manage their APIs- to learn how to work with their API you can view the "API Docs" option that accompanies each dataset (click "API" in the top right).  [Here's an example](https://dev.socrata.com/foundry/data.cityofnewyork.us/98et-3mve) from a dataset we use.
+
+The platform is currently using the following open datasets:
 
 * [2017-2018 School Locations](https://data.cityofnewyork.us/Education/2017-2018-School-Locations/p6h4-mpyy)
 <br/> We use this dataset for the sign up process.  (It's in use on the current platform and will be incorporated into the new sign up form as well.)  Initially, each teacher participant created their school's "organization" when they signed up for the platform, but this lead to a number of duplicates when some teachers listed their school by name and others listed it by number.  By pulling school information from the Department of Education (DOE), we:
