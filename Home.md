@@ -14,4 +14,9 @@ Welcome to the wiki for version 2 of the Billion Oyster Project Digital Platform
 * [Accessing NYC Open Data's API to Import Relevant City Datasets](https://github.com/BillionOysterProject/digital-platform-beta/wiki/Accessing-NYC-Open-Data%E2%80%99s-API-to-Import-Relevant-City-Datasets)
 * [CSS, Fonts, and Styling](https://github.com/BillionOysterProject/digital-platform-beta/wiki/CSS,-Fonts,-and-Styling)
 
+## Version 1 of the Platform
+* [Original project in Github](https://github.com/BillionOysterProject/Digital-Platform)
+* [Version 1 Wiki](https://github.com/BillionOysterProject/docs/wiki)
+
+
 
