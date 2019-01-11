@@ -1,4 +1,6 @@
-Welcome to the wiki for version 2 of the Billion Oyster Project Digital Platform!  This is a work in progress at the moment as we prepare to release the beta, so we'll be adding more to this Table of Contents as we go.  If you have any questions, feel free to reach out to Heather Flanagan, BOP's Digital Learning Specialist, who is the product manager, UX designer, and frontend developer for the project at: bop.digital.platform@nyharbor.org
+Welcome to the wiki for version 2 of the Billion Oyster Project Digital Platform!  This is a work in progress at the moment as we prepare to release the beta, so we'll be adding more to this Table of Contents as we go.  
+
+For the best overall view of Billion Oyster Project's data collection and software development work, including our work on version 2 of the platform, check out our presentation, "[Data Collection and Software Development at Billion Oyster Project](https://www.arcgis.com/apps/MapJournal/index.html?appid=e3572b3684894222b3f9d1347079cef4)."  It's built as an ArcGIS Story Map, so you can quickly scroll through it to browse or read through it in detail. If you have any questions, feel free to reach out to Heather Flanagan, BOP's Digital Learning Specialist, who is the product manager, UX designer, and frontend developer for the project at: bop.digital.platform@nyharbor.org
 
 # Table of Contents
 
