@@ -4,6 +4,8 @@ NYC Open Data uses Socrata to manage their APIs- to learn how to work with their
 
 > NOTE: Check each NYC dataset **very carefully** to ensure that the field you are looking at does not contain extra spaces or characters if you're going to use one field as a key to map to a different table.  For example, the terms "ats_system_code" and "dbn" are unique numerical codes used for each school, and you can use them, like we do, to create a table that pulls school location information AND demographic information from two different datasets into one table.  But the "ats_system_code" field in the 2017-2018 School Locations dataset contains an extra set of spaces that the "dbn" field in the Demographic Snapshot does not contain.  If you try to use a function to map them it won't work unless you trim the extra spaces.  This may also occasionally pop up if some values are capitalized or not, so check the formatting carefully!  
 
+It's also important to note that school names may not match exactly from dataset to dataset!  For example, one dataset lists "The Longwood Academy _of_ Discovery" and another "The Longwood Academy _for_ Discovery."  So matching on a consistent, unique field like ATS Code or DBN is key.
+
 The platform is currently using the following open datasets:
 
 * [2017-2018 School Locations](https://data.cityofnewyork.us/Education/2017-2018-School-Locations/p6h4-mpyy)
