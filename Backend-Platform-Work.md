@@ -23,7 +23,7 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 ![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
 
 ## Prep for the New Beta Platform
-Next, we identified goals for the new platform architecture, including:
+Next, @ghetzel helped us identify goals for the new platform architecture, including:
 
 * the ability to swap out/add new databases
 * a language-agnostic templating engine that would allow BOP to find frontend developers 
