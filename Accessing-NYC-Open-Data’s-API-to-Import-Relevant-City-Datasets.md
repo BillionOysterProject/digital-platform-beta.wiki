@@ -21,5 +21,9 @@ The platform is currently using the following open datasets:
 
 Going forward, we're also planning to include other NYC Open Data sets.  We included the unique identifying code used by the NYC Parks Department for each city park for each of our restoration sites in the database, which means we can provide information for participants on the site's accessibility for people with disabilities, bathrooms, waterfront access points, and more.  This will provide teachers with a crucial piece of support to help them plan for and differentiate their instruction for their students.  Environmental datasets from agencies like the Department of Environmental protection will allow students to compare their data to the city's. And information about political districts can support students who want to engage with local politicians about what they want to see in their communities.  
 
+*Prospective Datasets*:
+* [City Council Members](https://data.cityofnewyork.us/City-Government/Council-Members/uvw5-9znb) (updated monthly
+
+
 If you're interested in seeing a particular NYC Open Data set on the platform, you can get in touch with Heather Flanagan, the platform's developer and product manager, at: bop.digital.platform@nyharbor.org
 
