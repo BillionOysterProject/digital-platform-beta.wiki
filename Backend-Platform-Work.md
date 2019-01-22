@@ -4,9 +4,9 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 
 * Providing background information on the project the original platform is forked from, MEAN.JS, and detailing challenges experienced by the tech community with the frontend framework, AngularJS version 1.
 
-* Review of existing Amazon Web Services configurations, and helping the product manager come up with a more appropriately scaled, cost-saving plan while the platform was not under active development (moving from three medium EC2 instances [for Dev, Staging, and Prod] to a micro instance for Dev and a medium for Prod, eliminating Staging), and executing that plan.  
+* Review of existing Amazon Web Services configurations, and helping the product manager come up with a more appropriately scaled, cost-saving plan while the platform was not under active development (moving from three medium EC2 instances [for Dev, Staging, and Prod] to a micro instance for Dev and a medium for Prod, eliminating Staging), and executing that plan by making the changes in AWS.  
 
-* Creation of a service delivery architecture diagram:
+* Creation of a service delivery architecture diagram to help onboard new contractors or pro-bono contributors:
 ![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
 
 
