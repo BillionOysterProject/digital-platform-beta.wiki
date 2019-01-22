@@ -13,6 +13,8 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 
 * Setting up a new configuration in mLab, and performing a database migration for both the development and production databases. 
 
+* Migrated public DNS from contractor-managed services to BOP-managed services and added Cloudflare CDN and DDoS protection.
+
 * Helping troubleshoot and fix dozens of bugs with the original platform.
 
 * Advising on and performing code reviews of BOP staff's code.
