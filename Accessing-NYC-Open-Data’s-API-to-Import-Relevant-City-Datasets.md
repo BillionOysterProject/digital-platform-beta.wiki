@@ -6,6 +6,8 @@ NYC Open Data uses Socrata to manage their APIs- to learn how to work with their
 
 > ADDITIONAL NOTE ON DATA NORMALIZATION: It's also important to note that school names may not match exactly from dataset to dataset!  For example, one dataset lists "The Longwood Academy _of_ Discovery" and another "The Longwood Academy _for_ Discovery."  So matching on a consistent, unique field like ATS Code or DBN is key.
 
+## Current Use
+### Datasets
 The platform is currently using the following open datasets:
 
 * [2017-2018 School Locations](https://data.cityofnewyork.us/Education/2017-2018-School-Locations/p6h4-mpyy)
@@ -19,11 +21,43 @@ The platform is currently using the following open datasets:
 * [2013-2018 Demographic Snapshot School](https://data.cityofnewyork.us/Education/2013-2018-Demographic-Snapshot-School/s52a-8aq6)
 <br/> This dataset contains student demographic and enrollment data by school from 2013-14 through 2017-18.  Recently, the NYC DOE has started moving away from the commonly used "Title I" designation as its core metric for identifying high-needs schools.  Instead, they use Poverty % and the Economic Need Index.  Since each school has a unique identifying code in the City's database (sometimes referred to as the "ATS Code," sometimes the "DBN" in different datasets), and we associated that code with each school's "organization" in our database, we were able to pull in this set of demographic data, which includes the economic data above, plus numbers and percentages of students by race, ethnicity, disability, and more.  It's a way that we can make sure our team devotes extra resources and attention to schools who need us the most.
 
+### How to integrate a dataset into the platform
+1. In your Diecast template, in the front matter, add *each* dataset as a separate binding.  For example:
+``` 
+-   name:  nycSchoolDemographics
+    resource: 'https://data.cityofnewyork.us/resource/98et-3mve.json' 
+    param_joiner: ','
+    params:
+        $limit: 15000
+        year: '2017-18'
+        $select: 
+        - year
+        - economic_need_index
+        - asian_2
+        - black_2
+        - dbn
+        - english_language_learners_2
+        - hispanic_2
+        - poverty_2
+        - students_with_disabilities_2
+        - white_2
+        - school_name
+```
+2. You'll need to use NYC Open Data's API conventions instead of the platform's API conventions.  For example, this means that instead of specifying "limit" as a parameter, you'll use "$limit" (see above).
+
+3. Use ` param_joiner: ',' ` to separate parameters using a comma, per NYC Open Data's conventions.
+
+4. To only pull specific fields, use "$select" and list out the exact name of each field, like the example above.
+
+## Future Use
 Going forward, we're also planning to include other NYC Open Data sets.  We included the unique identifying code used by the NYC Parks Department for each city park for each of our restoration sites in the database, which means we can provide information for participants on the site's accessibility for people with disabilities, bathrooms, waterfront access points, and more.  This will provide teachers with a crucial piece of support to help them plan for and differentiate their instruction for their students.  Environmental datasets from agencies like the Department of Environmental protection will allow students to compare their data to the city's. And information about political districts can support students who want to engage with local politicians about what they want to see in their communities.  
 
 **Prospective Datasets**:
-* [City Council Members](https://data.cityofnewyork.us/City-Government/Council-Members/uvw5-9znb) (updated monthly)
+* [City Council Members](https://data.cityofnewyork.us/City-Government/Council-Members/uvw5-9znb)
+* [Directory of Toilets in Public Parks](https://data.cityofnewyork.us/Recreation/Directory-Of-Toilets-In-Public-Parks/hjae-yuav)
+* [Directory of Parks Disability Accessibility Facilities and Programs](https://data.cityofnewyork.us/Recreation/Directory-of-Parks-Disability-Accessibility-Facili/e4ej-j6hn)
 
+> Note: there are many other potentially useful datasets on NYC Open Data, but not all of them have an API.
 
 If you're interested in seeing a particular NYC Open Data set on the platform, you can get in touch with Heather Flanagan, the platform's developer and product manager, at: bop.digital.platform@nyharbor.org
 
