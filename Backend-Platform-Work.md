@@ -5,7 +5,7 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 * Providing background information on the project the original platform is forked from, MEAN.JS, and detailing challenges experienced by the tech community with the frontend framework, AngularJS version 1.
 * Review of existing Amazon Web services configurations.
 * Creation of a service delivery architecture diagram:
-
+![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
 
 
 Next, we identified goals for the new platform architecture, including:
