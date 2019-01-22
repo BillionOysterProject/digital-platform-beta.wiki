@@ -10,7 +10,11 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 
 * Setting up a new configuration for Codeship, the original platform's deployment service.
 
-* Setting up a new configuration in mLab, and performing a database migration for both the development and production databases.  
+* Setting up a new configuration in mLab, and performing a database migration for both the development and production databases. 
+
+* Helping troubleshoot and fix all bugs with the original platform.
+
+* Advising on and performing maintenance like renewing SSL certificates. 
 
 * Creation of a service delivery architecture diagram to help onboard new contractors or pro-bono contributors:
 ![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
