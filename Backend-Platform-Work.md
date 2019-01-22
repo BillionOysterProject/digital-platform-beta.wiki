@@ -1,6 +1,6 @@
 In order to create a digital platform that would allow for more stability, flexibility, and community participation going forward, in 2018 we undertook a complete re-write of the existing BOP Digital Platform.  
 
-First, a pro-bono contributor conducted an analysis of the existing platform to help BOP staff understand what the original contractors had delivered, since this documentation did not exist. This included:
+But first, a pro-bono contributor, @ghetzel, conducted an analysis of the existing platform to help BOP staff understand what the original contractors had delivered, since this documentation did not exist. This included:
 
 * Background on the framework, AngularJS version 1
 
