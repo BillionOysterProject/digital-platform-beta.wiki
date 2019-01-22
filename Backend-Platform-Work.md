@@ -1,5 +1,6 @@
 In order to create a digital platform that would allow for more stability, flexibility, and community participation going forward, in 2018 we undertook a complete re-write of the existing BOP Digital Platform.  
 
+## Work on the Original Platform
 But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), conducted an analysis of the existing platform to help BOP staff understand what the original contractors had delivered, since this documentation did not exist.  He also helped us reduce our digital infrastructure costs, mitigate risk, and stabilize the original platform. This included:
 
 * Providing background information on the project the original platform is forked from, MEAN.JS, and detailing challenges experienced by the tech community with the frontend framework, AngularJS version 1.
@@ -21,7 +22,7 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 * Creation of a service delivery architecture diagram to help onboard new contractors or pro-bono contributors:
 ![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
 
-
+## Prep for the New Beta Platform
 Next, we identified goals for the new platform architecture, including:
 
 * the ability to swap out/add new databases
