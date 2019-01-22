@@ -44,6 +44,24 @@ The platform is currently using the following open datasets:
         - students_with_disabilities_2
         - white_2
         - school_name
+
+-   name:  nycSchoolLocations
+    resource: 'https://data.cityofnewyork.us/resource/r2nx-nhxe.json' 
+    param_joiner: ','
+    params:
+        $limit: 15000
+        $select: 
+        - ats_system_code
+        - council_district
+        - grades_text
+        - location_1_address
+        - location_1_city
+        - location_1_state
+        - location_1_zip
+        - location_category_description
+        - nta_name
+        - location_type_description  
+        - location_name
 ```
 3. You'll need to use NYC Open Data's API conventions instead of the platform's API conventions.  For example, this means that instead of specifying "limit" as a parameter, you'll use "$limit" (see above).
 
