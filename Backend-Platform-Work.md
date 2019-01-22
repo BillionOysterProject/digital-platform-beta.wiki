@@ -14,6 +14,8 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 
 * Helping troubleshoot and fix all bugs with the original platform.
 
+* Advising on and performing code reviews of BOP staff's code.
+
 * Advising on and performing maintenance like renewing SSL certificates. 
 
 * Creation of a service delivery architecture diagram to help onboard new contractors or pro-bono contributors:
