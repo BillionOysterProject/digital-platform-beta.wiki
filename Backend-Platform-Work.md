@@ -25,5 +25,5 @@ But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), condu
 ## Prep for the New Beta Platform
 Next, @ghetzel helped us identify goals for the new platform architecture, including:
 
-* the ability to swap out/add new databases
+* the ability to swap out/add new databases (to address issues caused by the original platform's database not being a relational database)
 * a language-agnostic templating engine that would allow BOP to find frontend developers 
