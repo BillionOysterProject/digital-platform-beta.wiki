@@ -3,7 +3,9 @@ In order to create a digital platform that would allow for more stability, flexi
 But first, a pro-bono contributor, [@ghetzel](https://github.com/ghetzel), conducted an analysis of the existing platform to help BOP staff understand what the original contractors had delivered, since this documentation did not exist. This included:
 
 * Providing background information on the project the original platform is forked from, MEAN.JS, and detailing challenges experienced by the tech community with the frontend framework, AngularJS version 1.
-* Review of existing Amazon Web services configurations.
+
+* Review of existing Amazon Web Services configurations, and helping the product manager come up with a more appropriately scaled, cost-saving plan while the platform was not under active development (moving from three medium EC2 instances [for Dev, Staging, and Prod] to a micro instance for Dev and a medium for Prod, eliminating Staging), and executing that plan.  
+
 * Creation of a service delivery architecture diagram:
 ![service delivery architecture diagram of the original platform](https://raw.githubusercontent.com/BillionOysterProject/digital-platform-beta/master/frontend/assets/img/infra-diagram.png)
 
