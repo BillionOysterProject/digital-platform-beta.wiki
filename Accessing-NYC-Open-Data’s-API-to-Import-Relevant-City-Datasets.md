@@ -22,7 +22,7 @@ The platform is currently using the following open datasets:
 <br/> This dataset contains student demographic and enrollment data by school from 2013-14 through 2017-18.  Recently, the NYC DOE has started moving away from the commonly used "Title I" designation as its core metric for identifying high-needs schools.  Instead, they use Poverty % and the Economic Need Index.  Since each school has a unique identifying code in the City's database (sometimes referred to as the "ATS Code," sometimes the "DBN" in different datasets), and we associated that code with each school's "organization" in our database, we were able to pull in this set of demographic data, which includes the economic data above, plus numbers and percentages of students by race, ethnicity, disability, and more.  It's a way that we can make sure our team devotes extra resources and attention to schools who need us the most.
 
 ### How to integrate a dataset into the platform
-1. In your Diecast template, in the front matter, add *each* dataset as a separate binding.  For example:
+1. In your [Diecast template](https://github.com/ghetzel/diecast), in the front matter, add *each* dataset as a separate binding.  For example:
 ``` 
 -   name:  nycSchoolDemographics
     resource: 'https://data.cityofnewyork.us/resource/98et-3mve.json' 
@@ -57,7 +57,7 @@ Going forward, we're also planning to include other NYC Open Data sets.  We incl
 * [Directory of Toilets in Public Parks](https://data.cityofnewyork.us/Recreation/Directory-Of-Toilets-In-Public-Parks/hjae-yuav)
 * [Directory of Parks Disability Accessibility Facilities and Programs](https://data.cityofnewyork.us/Recreation/Directory-of-Parks-Disability-Accessibility-Facili/e4ej-j6hn)
 
-> Note: there are many other potentially useful datasets on NYC Open Data, but not all of them have an API.
+> Note: there are many other potentially useful datasets on NYC Open Data, but not all of them have an API.  These datasets would get integrated using different methods than what's described here.
 
 If you're interested in seeing a particular NYC Open Data set on the platform, you can get in touch with Heather Flanagan, the platform's developer and product manager, at: bop.digital.platform@nyharbor.org
 
