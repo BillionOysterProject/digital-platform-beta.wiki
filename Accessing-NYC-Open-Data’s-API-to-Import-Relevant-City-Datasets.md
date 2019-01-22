@@ -22,7 +22,7 @@ The platform is currently using the following open datasets:
 <br/> This dataset contains student demographic and enrollment data by school from 2013-14 through 2017-18.  Recently, the NYC DOE has started moving away from the commonly used "Title I" designation as its core metric for identifying high-needs schools.  Instead, they use Poverty % and the Economic Need Index.  Since each school has a unique identifying code in the City's database (sometimes referred to as the "ATS Code," sometimes the "DBN" in different datasets), and we associated that code with each school's "organization" in our database, we were able to pull in this set of demographic data, which includes the economic data above, plus numbers and percentages of students by race, ethnicity, disability, and more.  It's a way that we can make sure our team devotes extra resources and attention to schools who need us the most.
 
 ### How to integrate a dataset into the platform
-1. On the dataset's NYC Open Data page, click "API" and copy the url for the "API Endpoint."  You'll use this as the resource for your Diecast template](https://github.com/ghetzel/diecast).
+1. On the dataset's NYC Open Data page, click "API" and copy the url for the "API Endpoint."  You'll use this as the resource for your [Diecast template](https://github.com/ghetzel/diecast).
 
 2. In your template, in the front matter, add *each* dataset as a separate binding.  For example:
 ``` 
