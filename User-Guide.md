@@ -2,7 +2,7 @@
 
 ## Sign Up
 
-## Registering Oysters
+## [Registering Oysters](https://github.com/BillionOysterProject/digital-platform-beta/wiki/Registering-Oysters)
 
 ## Entering Data
 
