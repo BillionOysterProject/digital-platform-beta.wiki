@@ -30,8 +30,17 @@ You can learn more about Diecast or contact its developer through Github: [https
 
 ##  List of Services
 ### MongoDB (formerly accessed via mLab, a database-as-a-service which was acquired by MongoDB in October 2018)
+MongoDB is our database.  This is a paid service.
 
 ### Cloudflare
+Cloudflare includes a suite of services- we are using it as a Content Distribution Network (CDN), Distributed Denial of Service (DDoS) mitigation service, and Domain Name System (DNS) nameserver.  This is a free service (you can pay for additional features and upgrades).
+
+* A CDN is used for caching and speeding up the delivery of static web assets (CSS, JavaScript, images).  This means that Cloudflare serves certain platform files for us that are unlikely to change, instead of having to hit our servers directly.  This speeds up how fast the site loads, and reduces the load on our servers (along with the corresponding costs in Amazon Web Services).  Currently, Cloudflare diverts 37% of all requests to the platform.
+
+* We are unlikely to suffer a DDoS attack, but the protection comes for free from Cloudflare, so it's a useful feature to have.  If a DDoS attack actually did happen, the platform administrator should log into the Cloudflare interface and click the "I'm under attack" button.
+
+* We are using Cloudflare as a DNS because it enables us to use the CDN functionality.  As a bonus, for the platform administrator, their interface tends to be better than other DNS services.
+
 
 ### GoDaddy
 
